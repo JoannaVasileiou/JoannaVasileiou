@@ -38,12 +38,6 @@
 ╚══════════════════════════════════════════════════════════════╝
 ```
 
-<p align="center">
-  <i>🎮 Every contribution is another move.</i><br>
-  <i>🐉 Every bug is another enemy.</i><br>
-  <i>⭐ Every commit gets me closer to the next level.</i>
-</p>
-
 ## 🌐 LINKS
 
 <p align="center">
